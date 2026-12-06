@@ -20,10 +20,11 @@ A native, zero-patch **Windows 11** & **Windows Terminal** port of [`sgt-nylle/o
 windows-sub-theme/
 ├── backgrounds/
 │   ├── 01-stockholm-archipelago-night-patrol.png   # Default: Surfaced Cold War bluedark night patrol
-│   ├── 02-hms-gotland-tactical-blueprint.png       # Naval intelligence & engineering blueprint
-│   ├── 03-baltic-sonar-silent-running.png          # Silent running below the Baltic halocline
-│   ├── 04-dawn-torpedo-run.png                     # Attack periscope convoy torpedo salvo
-│   └── 05-xmas-periscope-patrol.png                # Holiday edition: Santa hat on periscope
+│   ├── 02-robotbat-vastervik-night-patrol.png      # HMS Västervik (R136) robotbåt & Gotland archipelago patrol
+│   ├── 03-hms-gotland-tactical-blueprint.png       # Naval intelligence & engineering blueprint
+│   ├── 04-baltic-sonar-silent-running.png          # Silent running below the Baltic halocline
+│   ├── 05-dawn-torpedo-run.png                     # Attack periscope convoy torpedo salvo
+│   └── 06-xmas-periscope-patrol.png                # Holiday edition: Santa hat on periscope
 ├── apply-theme.ps1                                 # Non-admin PowerShell installer & rollback script
 ├── sub-theme.theme                                 # Native Windows 11 double-clickable .theme file
 ├── windows-terminal-scheme.json                    # Standalone Windows Terminal scheme snippet
@@ -37,7 +38,7 @@ windows-sub-theme/
 ## Quick Start
 
 ### Option A: PowerShell One-Liner (Recommended)
-No `git clone` required, and safe to re-run at any time — it smoothly updates your `Pictures\Sub-Theme` wallpapers (all **5 `2736×1824`** images), applies Dark Mode and DWM colors, sets the selected wallpaper live without signing out, and injects the `"Sub Theme"` color scheme into **Windows Terminal** (`settings.json`).
+No `git clone` required, and safe to re-run at any time — it smoothly updates your `Pictures\Sub-Theme` wallpapers (all **6 `2736×1824`** images), applies Dark Mode and DWM colors, sets the selected wallpaper live without signing out, and injects the `"Sub Theme"` color scheme into **Windows Terminal** (`settings.json`).
 
 **Default (wallpaper 1):**
 
@@ -45,10 +46,10 @@ No `git clone` required, and safe to re-run at any time — it smoothly updates 
 irm https://raw.githubusercontent.com/sgt-nylle/windows-sub-theme/main/apply-theme.ps1 | iex
 ```
 
-**With parameters (e.g. wallpaper 5 — Xmas Periscope Edition + set Windows Terminal default):**
+**With parameters (e.g. wallpaper 6 — Xmas Periscope Edition + set Windows Terminal default):**
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/sgt-nylle/windows-sub-theme/main/apply-theme.ps1))) -WallpaperIndex 5 -SetAsDefaultTerminalScheme
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/sgt-nylle/windows-sub-theme/main/apply-theme.ps1))) -WallpaperIndex 6 -SetAsDefaultTerminalScheme
 ```
 
 ### Option B: Clone & Run Locally (or Native `.theme` File)
@@ -80,7 +81,7 @@ Or double-click **`sub-theme.theme`** in File Explorer. Windows 11 will open **S
 
 ---
 
-## Five Included Cold War Bluedark Wallpapers (`2736×1824`)
+## Six Included Cold War Bluedark Wallpapers (`2736×1824`)
 
 <table>
   <tr>
@@ -92,35 +93,42 @@ Or double-click **`sub-theme.theme`** in File Explorer. Windows 11 will open **S
       <br><i>HSwMS Gotland</i> sailing out on the surface at night in deep Cold War bluedark steel &amp; anechoic tile detail — with free-flooding limber slots, sculpted turtleback sail fairings, white escape-trunk deck rings, cold exhaust mist, a naval escort tug with lattice radar mast, and a silver-blue cratered moon.
     </td>
     <td width="50%" align="center">
-      <a href="backgrounds/02-hms-gotland-tactical-blueprint.png">
-        <img src="backgrounds/02-hms-gotland-tactical-blueprint.png" alt="02 — HSwMS Gotland Naval Intelligence Blueprint" width="100%">
+      <a href="backgrounds/02-robotbat-vastervik-night-patrol.png">
+        <img src="backgrounds/02-robotbat-vastervik-night-patrol.png" alt="02 — HMS Västervik (R136) Robotbåt Night Patrol" width="100%">
       </a>
-      <br><b>02 · HSwMS Gotland (A19) Naval Intelligence Blueprint</b>
+      <br><b>02 · HMS Västervik (R136) Robotbåt Night Patrol</b>
+      <br>Norrköping-class <i>robotbåt</i> <i>HMS Västervik</i> (R136) at full speed through <i>Stockholms skärgård</i> at night, with <i>HSwMS Gotland</i> surfaced alongside on joint patrol. Profile modelled on the museum ship R142 Ystad (<a href="https://www.robotbatar.se/">robotbatar.se</a>): long raked bow with anchor pocket, faceted Bofors 57 mm turret, 53 cm torpedo tubes on deck, boxy bridge with lattice mast and saucer search radar, forward-angled RBS-15 missile canisters aft, swallow-tailed naval ensign, splinter camouflage and a long gas-turbine wake under a silver-blue moon.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="backgrounds/03-hms-gotland-tactical-blueprint.png">
+        <img src="backgrounds/03-hms-gotland-tactical-blueprint.png" alt="03 — HSwMS Gotland Naval Intelligence Blueprint" width="100%">
+      </a>
+      <br><b>03 · HSwMS Gotland (A19) Naval Intelligence Blueprint</b>
       <br>Deep bluedark naval engineering &amp; intelligence plate with internal torpedo reload skids, battery &amp; Stirling AIP compartments, escape trunks, acoustic polar signature rose, a ghosted Cold War Project 941 Typhoon (175 m) scale comparison profile, and three cross-sections.
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
-      <a href="backgrounds/03-baltic-sonar-silent-running.png">
-        <img src="backgrounds/03-baltic-sonar-silent-running.png" alt="03 — Baltic Thermocline Silent Running" width="100%">
+      <a href="backgrounds/04-baltic-sonar-silent-running.png">
+        <img src="backgrounds/04-baltic-sonar-silent-running.png" alt="04 — Baltic Thermocline Silent Running" width="100%">
       </a>
-      <br><b>03 · Baltic Thermocline — Silent Running (Clean Tactical Vibe)</b>
+      <br><b>04 · Baltic Thermocline — Silent Running (Clean Tactical Vibe)</b>
       <br>Deep abyssal bluedark cat-and-mouse scene below the halocline: <i>HSwMS Gotland</i> in full anechoic-tiled stealth trim with red-rigged conn windows and CSU 90-2 flank hydrophone staves pinging a massive Project 941 Typhoon-class submarine lurking in the distant sonar shadow.
     </td>
-    <td width="50%" align="center">
-      <a href="backgrounds/04-dawn-torpedo-run.png">
-        <img src="backgrounds/04-dawn-torpedo-run.png" alt="04 — Periscope Convoy Torpedo Salvo" width="100%">
-      </a>
-      <br><b>04 · Periscope Convoy Torpedo Salvo (Cold War Bluedark Twilight)</b>
-      <br>Attack periscope view in moody Cold War bluedark twilight with optical lens condensation droplets and stadia rangefinding crosshairs locked onto a 4-ship naval surface group as a two-torpedo <i>Torped 62</i> salvo streaks submerged beneath the dark-blue swell.
-    </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <a href="backgrounds/05-xmas-periscope-patrol.png">
-        <img src="backgrounds/05-xmas-periscope-patrol.png" alt="05 — Baltic Xmas Periscope Patrol" width="50%">
+    <td width="50%" align="center">
+      <a href="backgrounds/05-dawn-torpedo-run.png">
+        <img src="backgrounds/05-dawn-torpedo-run.png" alt="05 — Periscope Convoy Torpedo Salvo" width="100%">
       </a>
-      <br><b>05 · Baltic Xmas Periscope Patrol (Holiday Edition)</b>
+      <br><b>05 · Periscope Convoy Torpedo Salvo (Cold War Bluedark Twilight)</b>
+      <br>Attack periscope view in moody Cold War bluedark twilight with optical lens condensation droplets and stadia rangefinding crosshairs locked onto a 4-ship naval surface group as a two-torpedo <i>Torped 62</i> salvo streaks submerged beneath the dark-blue swell.
+    </td>
+    <td width="50%" align="center">
+      <a href="backgrounds/06-xmas-periscope-patrol.png">
+        <img src="backgrounds/06-xmas-periscope-patrol.png" alt="06 — Baltic Xmas Periscope Patrol" width="100%">
+      </a>
+      <br><b>06 · Baltic Xmas Periscope Patrol (Holiday Edition)</b>
       <br><i>HSwMS Gotland</i> at periscope depth beneath the calm Baltic Sea on a snowy winter night, sporting a festive red-and-white Santa hat perched on the attack periscope against a starry sky, silver-blue moon, and distant archipelago cabin glow.
     </td>
   </tr>

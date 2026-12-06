@@ -15,12 +15,13 @@
       injects the 16-color "Sub Theme" ANSI scheme into settings.json (with backup).
 
 .PARAMETER WallpaperIndex
-    Selects which of the 5 included Gotland-class wallpapers to set (1 to 5, default: 1):
+    Selects which of the 6 included Swedish Navy wallpapers to set (1 to 6, default: 1):
       1 = 01-stockholm-archipelago-night-patrol.png (Default)
-      2 = 02-hms-gotland-tactical-blueprint.png
-      3 = 03-baltic-sonar-silent-running.png
-      4 = 04-dawn-torpedo-run.png
-      5 = 05-xmas-periscope-patrol.png (Xmas Periscope Edition)
+      2 = 02-robotbat-vastervik-night-patrol.png (HMS Vastervik Robotbat Patrol)
+      3 = 03-hms-gotland-tactical-blueprint.png
+      4 = 04-baltic-sonar-silent-running.png
+      5 = 05-dawn-torpedo-run.png
+      6 = 06-xmas-periscope-patrol.png (Xmas Periscope Edition)
 
 .PARAMETER WallpaperStyle
     Desktop fit mode: Fill (default), Fit, Center, or Span.
@@ -41,7 +42,7 @@
 
 [CmdletBinding()]
 param(
-    [ValidateRange(1, 5)]
+    [ValidateRange(1, 6)]
     [int]$WallpaperIndex = 1,
 
     [ValidateSet('Fill', 'Fit', 'Center', 'Span')]
@@ -225,10 +226,11 @@ try {
     $RepoRawUrl = 'https://raw.githubusercontent.com/sgt-nylle/windows-sub-theme/main'
     $WallpaperFiles = @(
         '01-stockholm-archipelago-night-patrol.png',
-        '02-hms-gotland-tactical-blueprint.png',
-        '03-baltic-sonar-silent-running.png',
-        '04-dawn-torpedo-run.png',
-        '05-xmas-periscope-patrol.png'
+        '02-robotbat-vastervik-night-patrol.png',
+        '03-hms-gotland-tactical-blueprint.png',
+        '04-baltic-sonar-silent-running.png',
+        '05-dawn-torpedo-run.png',
+        '06-xmas-periscope-patrol.png'
     )
 
     $PicturesDir = [Environment]::GetFolderPath('MyPictures')
@@ -389,6 +391,6 @@ Write-Host ""
 Write-Host "========================================================================" -ForegroundColor DarkCyan
 Write-Host "  Sub Theme (Gotland Navy) applied to Windows 11!" -ForegroundColor Cyan
 Write-Host "  - Wallpapers saved : $WallpaperDir" -ForegroundColor Gray
-Write-Host "  - Cycle wallpapers : .\apply-theme.ps1 -WallpaperIndex 5 (1..5)" -ForegroundColor Gray
+Write-Host "  - Cycle wallpapers : .\apply-theme.ps1 -WallpaperIndex 6 (1..6)" -ForegroundColor Gray
 Write-Host "  - Revert to default: .\apply-theme.ps1 -Revert" -ForegroundColor Gray
 Write-Host "========================================================================" -ForegroundColor DarkCyan
